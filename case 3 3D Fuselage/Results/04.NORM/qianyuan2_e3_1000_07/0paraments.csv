@@ -1,0 +1,2 @@
+width,modes,epochs,lr,ntarin,ntest,batch_size
+64,128,50,0.001,140,20,10

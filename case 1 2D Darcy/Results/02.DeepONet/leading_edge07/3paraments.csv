@@ -1,0 +1,2 @@
+epochs,lr,ntrain,ntest,batch_size
+1000,0.001,700,300,10
